@@ -1,0 +1,39 @@
+📖 GUIDE D'INSTALLATION ORIXA EXPERT
+==========================================
+
+ÉTAPE 1 - PRÉPARATION
+1. Ouvrez MetaTrader 5
+2. Allez dans Fichier → Ouvrir Dossier de données
+3. Naviguez vers MQL5/Experts/
+
+ÉTAPE 2 - COPIE DU FICHIER
+1. Copiez OrixaExpert_Final.mq5 dans le dossier Experts
+2. Redémarrez MetaTrader 5
+
+ÉTAPE 3 - COMPILATION
+1. Ouvrez l'éditeur MQL5 (F4)
+2. Fichier → Ouvrir → OrixaExpert_Final.mq5
+3. Compilez (F7)
+
+ÉTAPE 4 - INSTALLATION
+1. Retournez sur votre graphique
+2. Dans le Navigateur, allez dans Experts Advisors
+3. Glissez OrixaExpert_Final sur votre graphique
+
+ÉTAPE 5 - CONFIGURATION
+Paramètres recommandés:
+• LotSizePercent: 1.0 (1% du capital)
+• MaxPositions: 5
+• StopLoss: 200 points (20 pips)
+• TakeProfit: 400 points (40 pips)
+• MaxDailyLossPercent: 5.0
+
+ÉTAPE 6 - ACTIVATION
+1. Cochez "Autoriser le trading automatisé"
+2. Cliquez sur OK
+3. Vérifiez le journal (Ctrl+T)
+
+⚠️ CONSEILS IMPORTANTS:
+• Testez d'abord sur compte démo
+• Surveillez les performances
+• Ajustez le StopLoss selon la volatilité

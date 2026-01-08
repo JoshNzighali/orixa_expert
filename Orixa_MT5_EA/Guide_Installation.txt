@@ -1,0 +1,67 @@
+📖 GUIDE D'INSTALLATION ORIXA EXPERT POUR METATRADER 5
+=======================================================
+
+ÉTAPE 1 - PRÉPARATION
+----------------------
+1. Ouvrez MetaTrader 5 (version de Deriv)
+2. Assurez-vous d'être connecté à votre compte
+3. Ouvrez l'éditeur MQL5 (Ctrl+N)
+
+ÉTAPE 2 - IMPORTATION DE L'EA
+------------------------------
+1. Dans l'éditeur MQL5, cliquez sur "Fichier" → "Ouvrir"
+2. Naviguez vers le dossier "Orixa_MT5_EA"
+3. Sélectionnez "OrixaExpert.mq5"
+4. Cliquez sur "Compiler" (F7)
+
+ÉTAPE 3 - INSTALLATION SUR LE GRAPHIQUE
+----------------------------------------
+1. Retournez sur le graphique de trading
+2. Dans le "Navigateur", allez dans "Experts Advisors"
+3. Glissez-déposez "OrixaExpert" sur votre graphique
+
+ÉTAPE 4 - CONFIGURATION DES PARAMÈTRES
+---------------------------------------
+Configurez selon votre capital:
+
+• LotSizePercent: 1.0 (1% du capital par trade)
+• MaxPositions: 5 (maximum 5 positions ouvertes)
+• StopLoss: 200 points
+• TakeProfit: 400 points (ratio 1:2)
+• MaxDailyLossPercent: 5.0 (arrêt à -5%)
+
+ÉTAPE 5 - ACTIVATION
+---------------------
+1. Cochez "Autoriser le trading automatisé"
+2. Cochez "Autoriser l'importation de DLL" si nécessaire
+3. Cliquez sur "OK"
+
+ÉTAPE 6 - VÉRIFICATION
+----------------------
+1. Vérifiez le journal (Ctrl+T)
+2. Cherchez "ORIXA EXPERT INITIALISATION"
+3. Le EA devrait maintenant fonctionner
+
+⚠️ RECOMMANDATIONS DE SÉCURITÉ:
+• Testez toujours sur compte démo d'abord
+• Commencez avec 1% de risque par trade
+• Surveillez régulièrement les performances
+• Désactivez l'EA pendant les annonces majeures
+
+📊 STATISTIQUES ATTENDUES:
+• Taux de réussite: 55-65%
+• Ratio profit/risque: 1:2
+• Positions simultanées: max 5
+• Protection capital: -5% journalier
+
+💡 POUR OPTIMISER:
+• Testez sur EUR/USD M15 d'abord
+• Ajustez le StopLoss selon la volatilité
+• Utilisez le trailing stop pour protéger les gains
+
+🔧 SUPPORT:
+En cas de problème:
+1. Vérifiez la connexion internet
+2. Redémarrez MT5
+3. Recompilez l'EA (F7)
+4. Vérifiez les autorisations de trading

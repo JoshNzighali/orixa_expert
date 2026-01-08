@@ -1,0 +1,73 @@
+⚙️ CONFIGURATION ORIXA ULTIMATE - PARAMÈTRES OPTIMAUX
+========================================================
+
+🎯 OBJECTIFS DE PERFORMANCE:
+• Profit quotidien cible: 20%
+• Risque par trade: 1% du capital
+• Positions simultanées max: 5
+• Stop loss journalier: -5%
+
+📊 INDICATEURS UTILISÉS:
+1. Moyennes mobiles (EMA 9, SMA 21, SMA 50)
+2. RSI 14 - Momentum
+3. MACD 12,26,9 - Convergence/Divergence
+4. ADX 14 - Force de tendance
+5. Bollinger Bands 20,2 - Volatilité
+6. ATR 14 - Stop loss dynamique
+7. Stochastique 14,3,3 - Survente/Surachat
+8. CCI 20 - Cycles
+9. MFI 14 - Volume money flow
+10. OBV - Volume balance
+
+🧠 LOGIQUE DE DÉCISION IA:
+• Score d'achat > 70/100 avec confiance > 60%
+• Score de vente > 70/100 avec confiance > 60%
+• Ratio Achat/Vente > 1.5
+• Analyse multi-facteurs pondérée
+
+💰 GESTION DE CAPITAL AVANCÉE:
+• Intérêts composés activés
+• Calcul lot basé sur ATR (2x volatilité)
+• Ratio risque/profit 1:2 (minimum)
+• Trailing stop progressif
+• Ajustement TP selon force tendance
+
+⚡ PARAMÈTRES RECOMMANDÉS:
+
+📈 POUR CAPITAL 1000$:
+TargetDailyProfit: 20.0
+RiskPerTrade: 1.0
+MaxPositions: 3
+UseCompoundInterest: true
+
+📊 POUR CAPITAL 5000$:
+TargetDailyProfit: 15.0
+RiskPerTrade: 1.0
+MaxPositions: 5
+UseCompoundInterest: true
+
+🚀 POUR CAPITAL 10000$+:
+TargetDailyProfit: 10.0
+RiskPerTrade: 0.5
+MaxPositions: 5
+UseCompoundInterest: true
+
+⚠️ CONSEILS IMPORTANTS:
+1. Testez d'abord sur compte démo
+2. Commencez avec 1% de risque
+3. Surveillez le dashboard régulièrement
+4. Ajustez le TargetDailyProfit selon votre tolérance
+5. L'EA évite automatiquement les news majeures
+
+📈 PROJECTIONS:
+• Avec 20% quotidien et intérêts composés:
+  - Jour 1: 1000$ → 1200$
+  - Jour 5: 1000$ → 2488$
+  - Jour 10: 1000$ → 6192$
+  - Jour 20: 1000$ → 38338$
+
+🔧 DÉPANNAGE:
+• Vérifiez la connexion internet
+• Assurez-vous que MT5 est à jour
+• Vérifiez les permissions de trading automatisé
+• Consultez le journal (Ctrl+T) pour les erreurs

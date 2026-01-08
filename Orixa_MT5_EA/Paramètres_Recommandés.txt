@@ -1,0 +1,47 @@
+// PARAMÈTRES RECOMMANDÉS POUR ORIXA EXPERT
+// =============================================
+
+// COMPTE DE 1000$ :
+// LotSizePercent: 1.0
+// MaxPositions: 5
+// StopLoss: 150
+// TakeProfit: 300
+// TrailingStop: 75
+
+// COMPTE DE 5000$ :
+// LotSizePercent: 1.0
+// MaxPositions: 5
+// StopLoss: 200
+// TakeProfit: 400
+// TrailingStop: 100
+
+// COMPTE DE 10000$+ :
+// LotSizePercent: 1.0
+// MaxPositions: 5
+// StopLoss: 250
+// TakeProfit: 500
+// TrailingStop: 125
+
+// POUR LE SCALPING (M1-M5) :
+// LotSizePercent: 0.5
+// MaxPositions: 3
+// StopLoss: 50
+// TakeProfit: 100
+// TrailingStop: 25
+
+// POUR LE SWING TRADING (H1-H4) :
+// LotSizePercent: 1.0
+// MaxPositions: 3
+// StopLoss: 300
+// TakeProfit: 600
+// TrailingStop: 150
+
+// PAIRE RECOMMANDÉE :
+// EUR/USD, GBP/USD, USD/JPY
+// Période: M15 ou H1
+
+// CONSEILS :
+// 1. Testez d'abord sur un compte démo
+// 2. Ajustez le StopLoss selon la volatilité
+// 3. Ne jamais dépasser 5% de risque journalier
+// 4. Surveillez les actualités économiques

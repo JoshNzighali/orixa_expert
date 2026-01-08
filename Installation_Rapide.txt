@@ -1,0 +1,46 @@
+🚀 INSTALLATION RAPIDE ORIXA ULTIMATE
+=======================================
+
+ÉTAPE 1 - COPIER LE FICHIER:
+1. Ouvrez MetaTrader 5
+2. Allez dans: Fichier → Ouvrir Dossier de données
+3. Naviguez vers: MQL5/Experts/
+4. Copiez-y le fichier: OrixaUltimate.mq5
+
+ÉTAPE 2 - COMPILER:
+1. Ouvrez MetaEditor (F4)
+2. Fichier → Ouvrir → OrixaUltimate.mq5
+3. Compilez (F7)
+4. Attendez "0 erreur(s), 0 avertissement(s)"
+
+ÉTAPE 3 - INSTALLER SUR GRAPHIQUE:
+1. Retournez sur votre graphique
+2. Dans "Navigateur", allez dans "Experts Advisors"
+3. Glissez-déposez "OrixaUltimate" sur votre graphique
+
+ÉTAPE 4 - CONFIGURER:
+Paramètres recommandés pour débuter:
+• TargetDailyProfit: 20.0
+• RiskPerTrade: 1.0
+• MaxPositions: 5
+• UseCompoundInterest: true (✓)
+• UseAI_Decision: true (✓)
+• MaxDailyLoss: 5
+
+ÉTAPE 5 - ACTIVER:
+1. Cochez "Autoriser le trading automatisé"
+2. Cochez "Autoriser l'importation de DLL"
+3. Cliquez sur "OK"
+
+ÉTAPE 6 - VÉRIFIER:
+1. Ouvrez le journal (Ctrl+T)
+2. Cherchez "ORIXA ULTIMATE - INITIALISATION"
+3. Vérifiez que le dashboard s'affiche
+
+✅ PRÊT À TRADER!
+L'EA analysera maintenant le marché et prendra
+des décisions intelligentes automatiquement.
+
+📞 SUPPORT:
+Consultez Config_OrixaUltimate.txt pour plus d'infos
+et les paramètres optimaux selon votre capital.
